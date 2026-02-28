@@ -1,0 +1,10 @@
+.footer {
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    background: rgb(75, 111, 133);
+}
+.text {
+    font-size: 20px;
+    color: black
+}
