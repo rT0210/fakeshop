@@ -5,7 +5,7 @@ const Card = ({img, price, title}) => {
     return (
         <div className={styles.card}>
             <img className={styles.img} src={img} alt="" />
-            <p>{title}</p>
+            <p className={styles.title}>{title}</p>
             <div className={styles.textButton}>
                 <p className={styles.textPrice}>{price}</p>
                 <Button />

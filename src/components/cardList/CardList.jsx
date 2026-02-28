@@ -27,7 +27,7 @@ const CardList = () => {
     };
     getData();
   }, []);
-  console.log(data);
+
   return (
     <main className={styles.main}>
       <div className={styles.cardContainer}>
